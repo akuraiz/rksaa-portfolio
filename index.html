@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Heng Reaksa portfolio — IT student, developer, builder, and hardware enthusiast from Cambodia." />
+  <title>Heng Reaksa — IT Developer & Builder</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div id="cursor-glow" aria-hidden="true"></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#home" class="nav-logo" aria-label="Go to home">HR<span>.</span></a>
+
+      <ul class="nav-links" aria-label="Primary navigation">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#goals">Goals</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+          <span class="theme-icon theme-moon">☾</span>
+          <span class="theme-icon theme-sun">☀</span>
+        </button>
+
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav-drawer" id="nav-drawer">
+      <a href="#about">About</a>
+      <a href="#projects">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#goals">Goals</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero section-shell">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">IT Student & Builder</p>
+          <h1 class="hero-title reveal">
+            Hi, I’m <span>Reaksa</span><i>_</i>
+          </h1>
+          <p class="hero-subtitle reveal">
+            20-year-old developer turning curiosity into craft. From full-stack web apps to high-performance PC builds — I explore, learn, and ship.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+
+          <div class="hero-tags reveal" aria-label="Core skills">
+            <span>Laravel</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+            <span>Hardware</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-tilt-card>
+          <div class="orb-stage" id="orb-stage">
+            <div class="orb-ring ring-one"></div>
+            <div class="orb-ring ring-two"></div>
+            <div class="orb-ring ring-three"></div>
+            <div class="main-orb">
+              <span>&lt;/&gt;</span>
+            </div>
+            <div class="floating-chip chip-one">Full-stack</div>
+            <div class="floating-chip chip-two">NTTI</div>
+            <div class="floating-chip chip-three">Builder</div>
+          </div>
+          <div class="scroll-pill">
+            <span></span>
+            Scroll
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-shell about">
+      <div class="container two-col about-inner">
+        <div class="image-card reveal" data-tilt-card>
+          <img src="me.jpg" alt="Heng Reaksa" />
+          <div class="image-badge">4th Year at NTTI</div>
+        </div>
+
+        <div class="section-copy">
+          <p class="eyebrow reveal">/ About Me</p>
+          <h2 class="section-title reveal">Curious. Analytical. Always building.</h2>
+          <p class="section-desc reveal">
+            I am a disciplined IT student entering my 4th year at the National Technical Training Institute (NTTI) in Cambodia, with a deep passion for technology and problem-solving.
+          </p>
+          <p class="section-desc reveal">
+            Every project — whether it is a web app or a PC build — is an opportunity to understand deeply and share knowledge clearly. I believe in hands-on learning: the best way to master something is to build it.
+          </p>
+
+          <div class="stats-grid reveal">
+            <article>
+              <strong>3+</strong>
+              <span>Projects shipped</span>
+            </article>
+            <article>
+              <strong>6+</strong>
+              <span>Technologies</span>
+            </article>
+            <article>
+              <strong>4th</strong>
+              <span>Year student</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="now" class="section-shell terminal-section">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow reveal">/ What I’m Doing Now</p>
+          <h2 class="section-title reveal">Current Focus</h2>
+          <p class="section-desc reveal">
+            I believe in continuous learning. Interact with the terminal below to learn what I am focused on right now.
+          </p>
+        </div>
+
+        <div class="terminal reveal" id="terminal" aria-label="Interactive terminal">
+          <div class="terminal-topbar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <p><span class="terminal-accent">┌─────────────────────────────────────┐</span></p>
+            <p><span class="terminal-accent">│ reaksa.dev — Interactive Console     │</span></p>
+            <p><span class="terminal-accent">└─────────────────────────────────────┘</span></p>
+            <p>Type <button class="terminal-command" data-command="help">help</button> to get started.</p>
+          </div>
+          <form class="terminal-form" id="terminal-form">
+            <label for="terminal-input">visitor@reaksa.dev:~$</label>
+            <input id="terminal-input" autocomplete="off" spellcheck="false" />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-shell projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow reveal">/ Selected Work</p>
+          <h2 class="section-title reveal">Projects</h2>
+        </div>
+
+        <article class="featured-project reveal">
+          <div class="featured-copy">
+            <p class="project-label">Featured Project</p>
+            <h3>Full-Stack Laravel Ecommerce</h3>
+            <p>
+              A complete Ecommerce platform and management system built with Laravel. Features convenient browsing, secure payment flow, goods tracking, customer management, inventory control, and reporting dashboards.
+            </p>
+            <p class="takeaway">
+              Key takeaway: Real-world software architecture and complex relational problem-solving at scale.
+            </p>
+            <div class="tech-stack">
+              <span>Laravel</span>
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="comparison-card" id="ba-slider" data-tilt-card>
+            <img src="user.png" alt="User-facing ecommerce store page" class="ba-img ba-base" />
+            <img src="admin.png" alt="Admin dashboard" class="ba-img ba-after" />
+            <div class="ba-divider" id="ba-divider"><span></span></div>
+            <div class="ba-labels">
+              <span>User View</span>
+              <span>Admin View</span>
+            </div>
+            <p class="drag-hint">← Drag to compare →</p>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-tilt-card>
+            <div class="project-number">01</div>
+            <h3>PC Build & Optimization</h3>
+            <p>
+              Researched, budgeted, and assembled a high-performance 1440p gaming rig with a decision framework focused on performance-per-dollar and thermal efficiency.
+            </p>
+            <div class="tech-stack small">
+              <span>Hardware</span>
+              <span>1440p Gaming</span>
+              <span>Optimization</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt-card>
+            <div class="project-number">02</div>
+            <h3>Portfolio Website</h3>
+            <p>
+              Built and deployed an interactive personal portfolio with scroll animations, a live terminal, image comparison slider, and polished UI interactions.
+            </p>
+            <div class="tech-stack small">
+              <span>HTML/CSS</span>
+              <span>JavaScript</span>
+              <span>GSAP</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-shell skills">
+      <div class="container two-col">
+        <div class="section-copy">
+          <p class="eyebrow reveal">/ Toolkit</p>
+          <h2 class="section-title reveal">Technical Skills</h2>
+          <p class="section-desc reveal">
+            A practical toolkit across web development, backend systems, UI styling, and hardware troubleshooting.
+          </p>
+        </div>
+
+        <div class="skills-panel reveal" data-tilt-card>
+          <h3>Programming & Development</h3>
+          <div class="skill-list">
+            <span>HTML & CSS</span>
+            <span>PHP & MySQL</span>
+            <span>Laravel</span>
+            <span>Tailwind CSS</span>
+            <span>Bootstrap</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skills-panel wide reveal" data-tilt-card>
+          <h3>Hardware & Systems</h3>
+          <p>
+            My passion for high-performance systems is rooted in a data-driven approach — maximizing performance-per-dollar, optimizing thermals, and ensuring rock-solid stability.
+          </p>
+          <div class="system-grid">
+            <span>System Architecture</span>
+            <span>FPS/Dollar Analysis</span>
+            <span>Thermal Management</span>
+            <span>Hardware Troubleshooting</span>
+            <span>Cable Management</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals" class="section-shell goals">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow reveal">/ Looking Ahead</p>
+          <h2 class="section-title reveal">Vision & Goals</h2>
+        </div>
+
+        <div class="goal-timeline">
+          <article class="goal-item reveal" data-tilt-card>
+            <span>01</span>
+            <h3>Short-Term</h3>
+            <p>Master full-stack web development and elevate my UX/UI design skills to deliver polished, professional-grade interfaces.</p>
+          </article>
+          <article class="goal-item reveal" data-tilt-card>
+            <span>02</span>
+            <h3>Medium-Term</h3>
+            <p>Deliver projects that solve real-world problems and gain professional recognition in the Cambodian and global tech community.</p>
+          </article>
+          <article class="goal-item reveal" data-tilt-card>
+            <span>03</span>
+            <h3>Long-Term</h3>
+            <p>Become a respected IT professional with deep expertise across web development, software architecture, and hardware systems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="personal" class="section-shell personal">
+      <div class="container two-col">
+        <div class="section-copy">
+          <p class="eyebrow reveal">/ Beyond the Code</p>
+          <h2 class="section-title reveal">Gaming & Personal</h2>
+        </div>
+
+        <article class="personal-card reveal" data-tilt-card>
+          <h3>Games Played</h3>
+          <ul>
+            <li>Marvel Rivals</li>
+            <li>Sea of Thieves</li>
+            <li>Hogwarts Legacy</li>
+            <li>...and more!</li>
+          </ul>
+        </article>
+
+        <article class="personal-card reveal" data-tilt-card>
+          <h3>Tech & Gear</h3>
+          <ul>
+            <li>Keyboard: Aula F75</li>
+            <li>Mouse: IPI Float 88</li>
+            <li>Mousepad: X-raypad Aqua Control+</li>
+            <li>Building and optimizing PC hardware</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section-shell contact">
+      <div class="container contact-inner reveal" data-tilt-card>
+        <p class="eyebrow">/ Let’s Connect</p>
+        <h2>Got a project in mind?<br />Let’s talk.</h2>
+        <p>
+          Whether you want to collaborate, discuss tech, or just say hi — my inbox is always open.
+        </p>
+        <div class="contact-links">
+          <a href="https://github.com/akuraiz" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://web.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="nav-logo">HR<span>.</span></a>
+      <p>© 2025 Heng Reaksa. Built with &lt;/&gt; and passion.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
